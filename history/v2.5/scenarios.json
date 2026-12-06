@@ -1,0 +1,104 @@
+[
+  {
+    "name": "normal_off",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {
+      "enabled": false
+    }
+  },
+  {
+    "name": "normal_current",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {
+      "beta_H": 0,
+      "beta_N": 0
+    }
+  },
+  {
+    "name": "normal_history",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {}
+  },
+  {
+    "name": "normal_fast",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {
+      "leave_median_days": 30,
+      "return_days": 14
+    }
+  },
+  {
+    "name": "normal_slow",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {
+      "leave_median_days": 180,
+      "return_days": 60
+    }
+  },
+  {
+    "name": "stress_off",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {
+      "enabled": false
+    }
+  },
+  {
+    "name": "stress_current",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {
+      "beta_H": 0,
+      "beta_N": 0
+    }
+  },
+  {
+    "name": "stress_history",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {}
+  },
+  {
+    "name": "stress_fast",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {
+      "leave_median_days": 30,
+      "return_days": 14
+    }
+  },
+  {
+    "name": "stress_slow",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {
+      "leave_median_days": 180,
+      "return_days": 60
+    }
+  }
+]

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this research prototype, cite the repository and exact commit."
+title: "ISDWR-G"
+authors:
+  - name: "ISDWR-G project"
+repository-code: "https://github.com/YoungJoo-Kwon/ISDWR-G"
+type: software

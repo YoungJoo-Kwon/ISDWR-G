@@ -1,0 +1,182 @@
+[
+  {
+    "name": "U100_normal",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 1,
+    "ug_cap": 1
+  },
+  {
+    "name": "U100_high",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 1,
+    "ug_cap": 1
+  },
+  {
+    "name": "U100_lowrec",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 1,
+    "ug_cap": 1
+  },
+  {
+    "name": "U100_high_lowrec",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 1,
+    "ug_cap": 1
+  },
+  {
+    "name": "U030_normal",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 0.3,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U030_high",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 0.3,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U030_lowrec",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 0.3,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U030_high_lowrec",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 0.3,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U025_normal",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 0.25,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U025_high",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 0.25,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U025_lowrec",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 0.25,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U025_high_lowrec",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 0.25,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U020_normal",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 0.2,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U020_high",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 0.2,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U020_lowrec",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 0.2,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U020_high_lowrec",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 0.2,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U025_equal_normal",
+    "policy": "equal",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 0.25,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U025_equal_high_lowrec",
+    "policy": "equal",
+    "demand": 17.9,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 0.25,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U025_performance_normal",
+    "policy": "performance",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.1,
+    "ug_ratio": 0.25,
+    "ug_cap": 0.3
+  },
+  {
+    "name": "U025_performance_high_lowrec",
+    "policy": "performance",
+    "demand": 17.9,
+    "recovery": 0.25,
+    "fraction": 0.1,
+    "ug_ratio": 0.25,
+    "ug_cap": 0.3
+  }
+]

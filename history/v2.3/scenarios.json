@@ -1,0 +1,79 @@
+[
+  {
+    "name": "S01",
+    "policy": "equal",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.1
+  },
+  {
+    "name": "S02",
+    "policy": "performance",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.1
+  },
+  {
+    "name": "S03",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.1
+  },
+  {
+    "name": "S04",
+    "policy": "sustainable",
+    "demand": 10.2,
+    "recovery": 1,
+    "fraction": 0.1
+  },
+  {
+    "name": "S05",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 1,
+    "fraction": 0.1
+  },
+  {
+    "name": "S06",
+    "policy": "sustainable",
+    "demand": 17.9,
+    "recovery": 0.25,
+    "fraction": 0.1
+  },
+  {
+    "name": "S07",
+    "policy": "performance",
+    "demand": 17.9,
+    "recovery": 0.25,
+    "fraction": 0.1
+  },
+  {
+    "name": "S08",
+    "policy": "equal",
+    "demand": 17.9,
+    "recovery": 0.25,
+    "fraction": 0.1
+  },
+  {
+    "name": "M00",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0
+  },
+  {
+    "name": "M05",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.05
+  },
+  {
+    "name": "M20",
+    "policy": "sustainable",
+    "demand": 13.4,
+    "recovery": 1,
+    "fraction": 0.2
+  }
+]

@@ -1,0 +1,2 @@
+﻿mentoring_fraction,mentor_hours,dt_hours,scenario,policy,demand,recovery,output,backlog,mean_rate,capacity_pct,ever_depleted_pct,end_depleted_pct,work_exposure_pct,mean_B_end,peak_B,balance_error
+0.1,730.7999999998428,0.1,sustainable_high,sustainable,14,1,18646.744359434673,10595.255640565347,8.930433122334614,61.589193947135264,0.0,0.0,0.0,0.009703499037305267,0.1,1.0330040822736919e-08

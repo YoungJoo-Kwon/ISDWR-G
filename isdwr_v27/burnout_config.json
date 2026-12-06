@@ -1,0 +1,10 @@
+{
+  "initial": 0.1,
+  "I_half_days": 14,
+  "C_half_days": 28,
+  "rest_half_multiplier": 4,
+  "rest_baseline": 0.1,
+  "reference_work_hours": 8,
+  "C_weights": [0.5, 0.3, 0.2],
+  "note": "Exploratory assumptions, not fitted to individual longitudinal data. No feedback to productivity; fully absent days freeze slow states."
+}

@@ -1,0 +1,130 @@
+{
+  "targets": {
+    "exhaustion": 0.391,
+    "inefficacy": 0.496,
+    "cynicism": 0.314,
+    "joint": 0.181,
+    "lift": 2.9722852952474437
+  },
+  "fit": {
+    "R0_legacy": {
+      "exhaustion": 0.24128055880317703,
+      "inefficacy": -0.21156997059086308,
+      "cynicism": 0.35394889505719895
+    },
+    "R0": {
+      "exhaustion": 0.19161437185238114,
+      "inefficacy": -0.2253471922472739,
+      "cynicism": 0.19488620195936796
+    },
+    "R1": {
+      "exhaustion": 0.19161437185238114,
+      "inefficacy": -0.195186058588422,
+      "cynicism": 0.0910639542737541
+    },
+    "R2": {
+      "exhaustion": 0.19161437185238114,
+      "inefficacy": 0.36152758761664233,
+      "cynicism": 0.19488620195936796
+    },
+    "R3": {
+      "exhaustion": 0.19161437185238114,
+      "inefficacy": -0.2253471922472739,
+      "cynicism": 0.20502437740898838
+    },
+    "R4": {
+      "exhaustion": 0.19161437185238114,
+      "inefficacy": 0.36152758761664233,
+      "cynicism": 0.20502437740898838
+    },
+    "R4_fast": {
+      "exhaustion": 0.19161437185238114,
+      "inefficacy": 0.3638270320151836,
+      "cynicism": 0.2117008335324974
+    },
+    "R4_slow": {
+      "exhaustion": 0.19161437185238114,
+      "inefficacy": 0.343218090566724,
+      "cynicism": 0.18513265195554632
+    }
+  },
+  "train_seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027,
+    2028,
+    2029
+  ],
+  "test_seeds": [
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035,
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045,
+    2046,
+    2047,
+    2048,
+    2049,
+    2050,
+    2051,
+    2052,
+    2053,
+    2054,
+    2055,
+    2056,
+    2057,
+    2058,
+    2059
+  ],
+  "burn_in": 60,
+  "config": {
+    "initial": 0.1,
+    "I_half_days": 14,
+    "C_half_days": 28,
+    "rest_half_multiplier": 4,
+    "rest_baseline": 0.1,
+    "reference_work_hours": 8,
+    "C_weights": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "note": "Exploratory assumptions, not fitted to individual longitudinal data. No feedback to productivity; fully absent days freeze slow states."
+  }
+}

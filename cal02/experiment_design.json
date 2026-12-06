@@ -1,0 +1,75 @@
+{
+  "variants": {
+    "base": {},
+    "A_low": {
+      "lab_recovery_median": 0.65
+    },
+    "A_high": {
+      "lab_recovery_median": 0.85
+    },
+    "B_low": {
+      "lab_recovery_log_sd": 0.15
+    },
+    "B_high": {
+      "lab_recovery_log_sd": 0.45
+    },
+    "C_low": {
+      "B_half_log_sd": 0.2,
+      "F_recovery_log_sd": 0.1
+    },
+    "C_high": {
+      "B_half_log_sd": 0.65,
+      "F_recovery_log_sd": 0.4
+    },
+    "D_low": {
+      "external_stress_median_per_hour": 0.0075
+    },
+    "D_high": {
+      "external_stress_median_per_hour": 0.03
+    },
+    "E_short": {
+      "B_half_days": 7
+    },
+    "E_long": {
+      "B_half_days": 30
+    },
+    "F_equal": {
+      "lab_recovery_median": 1.0
+    },
+    "G_combined": {
+      "lab_recovery_median": 0.8,
+      "lab_recovery_log_sd": 0.4,
+      "B_half_days": 16
+    }
+  },
+  "baseline": {
+    "lab_demand_log_sd": 0.18,
+    "lab_recovery_median": 0.75,
+    "lab_recovery_log_sd": 0.3,
+    "sensitivity_log_sd": 0.2,
+    "B_half_days": 14,
+    "B_half_log_sd": 0.45,
+    "F_recovery_log_sd": 0.25,
+    "external_stress_median_per_hour": 0.015,
+    "external_stress_log_sd": 0.5
+  },
+  "thresholds": {
+    "exhaustion": 0.24128055880317703,
+    "inefficacy": -0.21156997059086308,
+    "cynicism": 0.35394889505719895,
+    "depression_screen": 0.44414330901407273,
+    "anxiety_screen": 0.33343494515376
+  },
+  "targets": {
+    "exhaustion": 0.391,
+    "inefficacy": 0.496,
+    "cynicism": 0.314,
+    "depression_screen": 0.348,
+    "anxiety_screen": 0.29,
+    "burnout_joint": 0.181
+  },
+  "days": 365,
+  "dt": 0.05,
+  "burn_in": 60,
+  "seed_sampling": 20261205
+}

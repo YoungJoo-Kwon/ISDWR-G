@@ -1,0 +1,46 @@
+{
+  "domestic_graduate": {
+    "source": "https://kilsh.or.kr/2023%EB%85%84-%EB%8F%85%EC%9E%90%EC%97%B0%EA%B5%AC%EA%B3%B5%EB%AA%A8%EC%82%AC%EC%97%85-%ED%95%99%EC%83%9D%EC%97%B0%EA%B5%AC%EB%85%B8%EB%8F%99%EC%9E%90-%EC%A0%95%EC%8B%A0%EA%B1%B4%EA%B0%95-%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC/",
+    "year": 2023,
+    "n": 365,
+    "kboss_n": 353,
+    "exhaustion": 0.391,
+    "inefficacy": 0.496,
+    "cynicism": 0.314,
+    "burnout_joint": 0.181,
+    "depression_screen": 0.348,
+    "anxiety_screen": 0.29,
+    "depression_diagnosis_history": 0.307,
+    "anxiety_diagnosis_history": 0.23,
+    "source_tables": {
+      "19": "diagnosis history, printed p38",
+      "21": "PHQ-9 >=10: 127/365; GAD-7 >=10: 106/365; joint burnout 64/353",
+      "22": "exhaustion 138/353; cynicism 111/353; inefficacy 175/353"
+    },
+    "sampling_limit": "Voluntary online survey; not nationally representative.",
+    "reference_only": {
+      "insomnia_risk": 0.148,
+      "sleep_disorder_diagnosis_history": 0.195,
+      "ocd_diagnosis_history": 0.096,
+      "panic_service_reason_count": 23
+    },
+    "panic_note": "Figure 16: 23 multiple-response service-use reasons, not a panic prevalence estimate."
+  },
+  "youth": {
+    "source": "https://www.opm.go.kr/opm/news/press-release.do?articleNo=158583&mode=view",
+    "annual_burnout": 0.322,
+    "depression_screen": 0.088
+  },
+  "international_phd": {
+    "source": "https://doi.org/10.1038/s41598-021-93687-7",
+    "depression_screen": 0.24,
+    "anxiety_screen": 0.17
+  },
+  "sweden_phd": {
+    "source": "https://www.sciencedirect.com/science/article/pii/S0048733324001276",
+    "annual_depression_care": 0.07,
+    "annual_anxiety_care": 0.05
+  },
+  "lwi_target": null,
+  "panic_target": null
+}

@@ -1,0 +1,10 @@
+[
+{"name":"equal_base","policy":"equal","demand":10.5,"recovery":1},
+{"name":"performance_base","policy":"performance","demand":10.5,"recovery":1},
+{"name":"sustainable_base","policy":"sustainable","demand":10.5,"recovery":1},
+{"name":"sustainable_low","policy":"sustainable","demand":8,"recovery":1},
+{"name":"sustainable_high","policy":"sustainable","demand":14,"recovery":1},
+{"name":"sustainable_high_lowrecovery","policy":"sustainable","demand":14,"recovery":0.25},
+{"name":"performance_high_lowrecovery","policy":"performance","demand":14,"recovery":0.25},
+{"name":"equal_high_lowrecovery","policy":"equal","demand":14,"recovery":0.25}
+]

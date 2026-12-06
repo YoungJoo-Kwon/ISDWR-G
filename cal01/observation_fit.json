@@ -1,0 +1,36 @@
+{
+  "thresholds": {
+    "exhaustion": 0.24128055880317703,
+    "inefficacy": -0.21156997059086308,
+    "cynicism": 0.35394889505719895,
+    "depression_screen": 0.44414330901407273,
+    "anxiety_screen": 0.33343494515376
+  },
+  "train_labs": 70,
+  "test_labs": 30,
+  "training": {
+    "exhaustion": 0.3909992193598751,
+    "inefficacy": 0.4960031225604996,
+    "cynicism": 0.3140046838407494,
+    "depression_screen": 0.3480015612802498,
+    "anxiety_screen": 0.29,
+    "burnout_joint": 0.18892271662763466
+  },
+  "heldout_simulated_labs": {
+    "exhaustion": 0.3596539162112933,
+    "inefficacy": 0.4759927140255009,
+    "cynicism": 0.2684153005464481,
+    "depression_screen": 0.3031329690346084,
+    "anxiety_screen": 0.28029143897996356,
+    "burnout_joint": 0.17522768670309655
+  },
+  "targets": {
+    "exhaustion": 0.391,
+    "inefficacy": 0.496,
+    "cynicism": 0.314,
+    "depression_screen": 0.348,
+    "anxiety_screen": 0.29,
+    "burnout_joint": 0.181
+  },
+  "warning": "Marginal threshold matching only; joint burnout is checked not forced; heldout simulations are not independent real data."
+}

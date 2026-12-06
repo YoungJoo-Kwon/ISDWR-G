@@ -1,0 +1,4 @@
+PASS slow-state bounds, causal daily update, rest, no demand, absence freeze, trailing average (test_burnout_state.py).
+Reference comparison (CAL02 engine, seed 2000): state_max_diff 0.0; output diff 0.0; events_equal True.
+60 annual paths: daily output, available-hours and absence totals verified by analyze_r.py.
+Max balance error 3.993045538663864e-08; max cap violation 0.0; max time violation 2.220446049250313e-16.

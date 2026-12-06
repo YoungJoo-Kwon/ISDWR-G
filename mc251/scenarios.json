@@ -1,0 +1,163 @@
+[
+  {
+    "name": "normal_off",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {
+      "enabled": false
+    }
+  },
+  {
+    "name": "normal_current",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {
+      "beta_H": 0,
+      "beta_N": 0
+    }
+  },
+  {
+    "name": "normal_history",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {}
+  },
+  {
+    "name": "normal_fast",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {
+      "leave_median_days": 30,
+      "return_days": 14
+    }
+  },
+  {
+    "name": "normal_slow",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {
+      "leave_median_days": 180,
+      "return_days": 60
+    }
+  },
+  {
+    "name": "stress_off",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {
+      "enabled": false
+    }
+  },
+  {
+    "name": "stress_current",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {
+      "beta_H": 0,
+      "beta_N": 0
+    }
+  },
+  {
+    "name": "stress_history",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {}
+  },
+  {
+    "name": "stress_fast",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {
+      "leave_median_days": 30,
+      "return_days": 14
+    }
+  },
+  {
+    "name": "stress_slow",
+    "team": {
+      "demand_per_work_hour": 17.9
+    },
+    "recovery": 0.25,
+    "lwi": {
+      "leave_median_days": 180,
+      "return_days": 60
+    }
+  },
+  {
+    "name": "cycle_deadline",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {},
+    "schedule": {
+      "blocks": [
+        {
+          "period_days": 28,
+          "start_day": 21,
+          "duration_days": 7,
+          "demand_factor": 1.5
+        }
+      ],
+      "preserve_total_demand": true
+    }
+  },
+  {
+    "name": "cycle_overload",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {},
+    "schedule": {
+      "blocks": [
+        {
+          "period_days": 56,
+          "start_day": 0,
+          "duration_days": 28,
+          "demand_factor": 1.5,
+          "recovery_factor": 0.5
+        }
+      ],
+      "preserve_total_demand": true
+    }
+  },
+  {
+    "name": "cycle_leave",
+    "team": {
+      "demand_per_work_hour": 13.4
+    },
+    "recovery": 1,
+    "lwi": {},
+    "schedule": {
+      "blocks": [
+        {
+          "period_days": 91,
+          "start_day": 84,
+          "duration_days": 5,
+          "closed": true,
+          "recovery_factor": 2
+        }
+      ],
+      "preserve_total_demand": true
+    }
+  }
+]

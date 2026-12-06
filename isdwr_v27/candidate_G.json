@@ -1,0 +1,11 @@
+{
+  "lab_demand_log_sd": 0.18,
+  "lab_recovery_median": 0.8,
+  "lab_recovery_log_sd": 0.4,
+  "sensitivity_log_sd": 0.2,
+  "B_half_days": 16,
+  "B_half_log_sd": 0.45,
+  "F_recovery_log_sd": 0.25,
+  "external_stress_median_per_hour": 0.015,
+  "external_stress_log_sd": 0.5
+}

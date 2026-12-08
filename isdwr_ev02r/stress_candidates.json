@@ -1,0 +1,26 @@
+{
+  "baseline": {},
+  "R1_slow_recovery": {
+    "stress_mode": 1,
+    "stress_fast_gain": 1.0,
+    "stress_rest_scale": 0.25
+  },
+  "R2_memory": {
+    "stress_mode": 1,
+    "stress_fast_gain": 0.4,
+    "stress_memory_hours": 24.0
+  },
+  "R3_combined": {
+    "stress_mode": 1,
+    "stress_fast_gain": 0.4,
+    "stress_memory_hours": 24.0,
+    "stress_rest_scale": 0.25
+  },
+  "R4_carryover": {
+    "stress_mode": 1,
+    "stress_fast_gain": 0.4,
+    "stress_memory_hours": 24.0,
+    "stress_rest_scale": 0.25,
+    "stress_carry_fraction": 0.25
+  }
+}
